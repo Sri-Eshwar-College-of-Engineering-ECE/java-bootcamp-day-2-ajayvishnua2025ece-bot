@@ -1,0 +1,146 @@
+STUDENT CLASS
+
+public class Student {
+    // Instance variables
+    String name;
+    int rollNo;
+
+    // Constructor to initialize instance variables
+    public Student(String name, int rollNo) {
+        this.name = name;
+        this.rollNo = rollNo;
+    }
+
+    public void display() {
+        // Local variable
+        String college = "ABC Engineering College";
+        
+        System.out.println("Name: " + name);
+        System.out.println("Roll No: " + rollNo);
+        System.out.println("College: " + college);
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student("Raj", 101);
+        s.display();
+    }
+}
+
+
+
+EMPLOYEE SALARY
+
+public class Employee {
+    // Instance variable
+    int basicSalary;
+
+    public Employee(int basicSalary) {
+        this.basicSalary = basicSalary;
+    }
+
+    public void calculateSalary() {
+        // Local variable
+        int bonus = 5000;
+        int totalSalary = basicSalary + bonus;
+        
+        System.out.println("Basic Salary: " + basicSalary);
+        System.out.println("Bonus: " + bonus);
+        System.out.println("Total Salary: " + totalSalary);
+    }
+
+    public static void main(String[] args) {
+        Employee emp = new Employee(30000);
+        emp.calculateSalary();
+    }
+}
+
+
+RECTANGLE AREA
+
+public class Rectangle {
+    // Instance variables
+    int length;
+    int breadth;
+
+    public Rectangle(int length, int breadth) {
+        this.length = length;
+        this.breadth = breadth;
+    }
+
+    public void findArea() {
+        // Local variable
+        int area = length * breadth;
+        
+        System.out.println("Length = " + length);
+        System.out.println("Breadth = " + breadth);
+        System.out.println("Area = " + area);
+    }
+
+    public static void main(String[] args) {
+        Rectangle rect = new Rectangle(10, 5);
+        rect.findArea();
+    }
+}
+
+
+
+
+BANK ACCOUNT
+
+
+
+public class BankAccount {
+    // Instance variable
+    int balance;
+
+    public BankAccount(int balance) {
+        this.balance = balance;
+    }
+
+    public void deposit() {
+        System.out.println("Current Balance: " + balance);
+        
+        // Local variable
+        int depositAmount = 2000;
+        System.out.println("Deposit Amount: " + depositAmount);
+        
+        // Update instance state
+        balance += depositAmount;
+        System.out.println("Updated Balance: " + balance);
+    }
+
+    public static void main(String[] args) {
+        BankAccount account = new BankAccount(10000);
+        account.deposit();
+    }
+}
+
+
+
+
+CIRCLE AREA
+
+
+
+public class Circle {
+    // Instance variable
+    int radius;
+
+    public Circle(int radius) {
+        this.radius = radius;
+    }
+
+    public void calculateArea() {
+        // Local variables
+        double pi = 3.14;
+        double area = pi * radius * radius;
+        
+        System.out.println("Radius = " + radius);
+        System.out.println("Area = " + area);
+    }
+
+    public static void main(String[] args) {
+        Circle circle = new Circle(7);
+        circle.calculateArea();
+    }
+}
